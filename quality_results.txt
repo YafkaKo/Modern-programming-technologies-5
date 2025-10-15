@@ -1,0 +1,13 @@
+=== Тест анализа качества сообщений ===
+Сообщение -> Качество
+---------------------
+'fix'                               -> bad
+'update'                            -> bad
+'wip'                               -> bad
+'some changes'                      -> bad
+'test'                              -> bad
+'add user authentication'           -> bad
+'Fix bug in login page'             -> good
+'fix bug in login page'             -> bad
+'feat: add new dashboard'           -> bad
+'refactor: cleanup code style'      -> bad

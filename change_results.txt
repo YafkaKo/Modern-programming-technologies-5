@@ -1,0 +1,11 @@
+=== Тест определения типа изменений ===
+Тестируем определение типов изменений:
+--------------------------------------
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+📄 Файлы: README.md -> Тип: docs
+warning: in the working copy of 'example.test.js', LF will be replaced by CRLF the next time Git touches it
+🧪 Файлы: example.test.js -> Тип: test
+warning: in the working copy of 'src/feature.js', LF will be replaced by CRLF the next time Git touches it
+💻 Файлы: src/feature.js -> Тип: feat
+warning: in the working copy of 'styles.css', LF will be replaced by CRLF the next time Git touches it
+🎨 Файлы: styles.css -> Тип: style

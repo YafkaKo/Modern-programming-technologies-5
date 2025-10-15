@@ -1,0 +1,26 @@
+=== Тест формата Conventional Commits ===
+✅ Правильные форматы:
+   ✓ feat: add user authentication system
+   ✓ fix: resolve memory leak in cache
+   ✓ docs: update API documentation
+   ✓ style: reformat code according to guidelines
+   ✓ refactor: simplify database connection logic
+   ✓ test: add unit tests for auth service
+   ✓ chore: update dependencies to latest versions
+   ✓ feat(api): implement new REST endpoints
+   ✓ fix(ui): correct button alignment issue
+
+❌ Неправильные форматы:
+   ✗ added new feature
+   ✗ fixed some bugs
+   ✗ updated stuff
+   ✗ changes
+   ✗ test commit
+   ✗ wip: incomplete feature
+   ✗ fix
+
+Проверка регулярного выражения:
+✓ Соответствует: 'feat: new feature'
+✓ Соответствует: 'fix(ui): button color'
+✗ Не соответствует: 'simple message'
+✓ Соответствует: 'docs: update readme'

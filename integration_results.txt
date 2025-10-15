@@ -1,0 +1,22 @@
+=== Интеграционный тест ===
+1. Тест с хорошим сообщением коммита:
+warning: in the working copy of 'good_message.txt', LF will be replaced by CRLF the next time Git touches it
+[1;33m🔄 Анализирую сообщение коммита...[0m
+[1;33m⚠️  Не удалось улучшить сообщение. Используем оригинальное.[0m
+   ✅ Коммит с хорошим сообщением выполнен успешно
+
+2. Тест с плохим сообщением:
+warning: in the working copy of 'feature.js', LF will be replaced by CRLF the next time Git touches it
+   Запускаем хук для плохого сообщения...
+[1;33m🔄 Анализирую сообщение коммита...[0m
+[1;33m⚠️  Не удалось улучшить сообщение. Используем оригинальное.[0m
+   ⚠️  Сообщение не изменилось (возможно, API недоступно)
+
+3. Проверка логов:
+   ✅ Лог-файл создан
+   Последние записи в логе:
+2025-10-15 14:14:56 Message quality: BAD (too short or empty: 3 chars)
+2025-10-15 14:14:56 Message needs improvement, generating enhanced version
+2025-10-15 14:14:56 Generating improved message...
+2025-10-15 14:14:59 Generated improved message: ...
+2025-10-15 14:14:59 Failed to generate improved message, using original

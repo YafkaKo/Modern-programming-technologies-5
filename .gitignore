@@ -1,3 +1,4 @@
 *.pyc
 __pycache__/
 .git/hooks/commit-msg.log
+tests/
